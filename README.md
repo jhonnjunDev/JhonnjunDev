@@ -127,9 +127,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Site-Loja&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=00F5FF&text_color=C9D1D9&ring_color=00F5FF" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=jhonnjunDev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=00F5FF&text_color=C9D1D9&ring_color=00F5FF" width="49%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Site-Loja&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=C9D1D9&langs_count=8" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhonnjunDev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=C9D1D9&langs_count=8" width="49%"/>
 
 </div>
 
@@ -139,7 +139,7 @@
 
 <div align="center">
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Site-Loja&theme=tokyonight&no-frame=true&column=7&no-bg=true)
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=jhonnjunDev&theme=tokyonight&no-frame=true&column=7&no-bg=true)
 
 </div>
 
@@ -149,7 +149,7 @@
 
 <div align="center">
 
-[![Jhonata's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Site-Loja&theme=tokyonight&bg_color=0D1117&color=00F5FF&point=FFFFFF&border=30363D&area=true&area_color=00F5FF)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Jhonata's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=jhonnjunDev&theme=tokyonight&bg_color=0D1117&color=00F5FF&point=FFFFFF&border=30363D&area=true&area_color=00F5FF)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
